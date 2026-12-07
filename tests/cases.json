@@ -1,0 +1,16 @@
+[
+  {
+    "input": "What is 12 * (3 + 4)?",
+    "expect_contains": ["84"],
+    "expect_tool": "calculator"
+  },
+  {
+    "input": "What is the current time?",
+    "expect_tool": "get_current_time"
+  },
+  {
+    "input": "Read the file notes.md and tell me its title in one line.",
+    "expect_contains": ["4417"],
+    "expect_tool": "read_file"
+  }
+]
