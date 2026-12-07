@@ -47,8 +47,6 @@ logs/
 
 # --- Workspace (agent file sandbox) ---
 workspace/
-*.txt
-*.md
 
 # --- Chainlit ---
 .clarity/
